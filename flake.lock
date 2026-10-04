@@ -2,11 +2,11 @@
   "nodes": {
     "community-modules": {
       "locked": {
-        "lastModified": 1789495304,
-        "narHash": "sha256-QVzLjx/57OyPC9aFUdJOvXTO6vVgbxRHQjGzu3bwUOY=",
+        "lastModified": 1789915875,
+        "narHash": "sha256-HLR4jtriTaLp3Re/CW1zVk9rMe3m4+r/69WNYp1e6Ek=",
         "owner": "finix-community",
         "repo": "community-modules",
-        "rev": "d3e5474e3d40081ef49ffa2c9dcc91aaf7c8a9f5",
+        "rev": "fde0284678c6ddda9641d963ddbb367c825f5696",
         "type": "github"
       },
       "original": {
@@ -17,27 +17,26 @@
     },
     "finix": {
       "locked": {
-        "lastModified": 1789831598,
-        "narHash": "sha256-pfOE0fgYhECQDc4bM/UbfnD7IaN03C4e2IETslpcOrA=",
-        "owner": "deathbymanatee",
+        "lastModified": 1790879978,
+        "narHash": "sha256-5zBEA/gywd8v9pY3PPbuhdKby9VdAtWPCpYOqv4RZUY=",
+        "owner": "finix-community",
         "repo": "finix",
-        "rev": "a863957a57e2507ccb758bbfe9f9b677d1be97a9",
+        "rev": "ee80f443e2b9a626ee77958df687ce08959b2a87",
         "type": "github"
       },
       "original": {
-        "owner": "deathbymanatee",
-        "ref": "modules/udev/systemd-udev",
+        "owner": "finix-community",
         "repo": "finix",
         "type": "github"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1789684949,
-        "narHash": "sha256-ZKhUe/2IJUq1JhKxKMu8rbkgSGmPP2ZCqlIPn40aGCM=",
+        "lastModified": 1790822859,
+        "narHash": "sha256-69xHQhAeMAD2wDXO7T2pcOZIF9Sga2W+JkmY2a11Ops=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "e554fab72f81915600f3f449b786fd9af40439a5",
+        "rev": "c59305bab2065cfecc4944690d9eedbb56f3a9fa",
         "type": "github"
       },
       "original": {

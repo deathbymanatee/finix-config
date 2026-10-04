@@ -43,7 +43,7 @@ in
     environment.systemPackages = with pkgs; [
       reaper
       # https://github.com/reaper-oss/sws/wiki/Installing-the-SWS-Extension-(for-end-users)/
-      reaper-sws-extension
+      # reaper-sws-extension
 
       # wine64 also???
       wineWow64Packages.yabridge
