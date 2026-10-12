@@ -43,6 +43,8 @@ in
     config.services.seatd.group
   ];
 
+  providers.firewall.allowedTCPPorts = [ 22 ];
+
   programs.brightnessctl.enable = true;
   programs.virtualbox.enable = true;
 
