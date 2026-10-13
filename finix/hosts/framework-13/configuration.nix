@@ -18,7 +18,6 @@ in
       # Include the results of the hardware scan.
       ./hardware-configuration.nix
       iwd
-      dhcpcd
       flatpak
       docker
       brightnessctl
@@ -43,6 +42,8 @@ in
   services.power-profiles-daemon.extraGroups = [
     config.services.seatd.group
   ];
+
+  providers.firewall.allowedTCPPorts = [ 22 ];
 
   programs.brightnessctl.enable = true;
   programs.virtualbox.enable = true;

@@ -26,6 +26,7 @@ in
       appimage-run
       cheese
       loupe
+      tor-browser
     ];
   };
 }
