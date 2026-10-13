@@ -85,7 +85,7 @@ in
     finit.services = {
       nix-daemon.environment.CURL_CA_BUNDLE = config.security.pki.caBundle;
     };
-    finit.cgroups.system.settings = {
+    finit.cgroups.system = {
       "cpu.weight" = 100;
     };
 
