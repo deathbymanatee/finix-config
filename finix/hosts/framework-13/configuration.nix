@@ -17,19 +17,22 @@ in
     [
       # Include the results of the hardware scan.
       ./hardware-configuration.nix
-      iwd
       flatpak
+      networkmanager
       docker
       brightnessctl
       power-profiles-daemon
       virtualbox
+      upower
+      incus
     ]
     ++ communityModules;
 
   configs.graphical-wlroots.enable = true;
   configs.graphical-wlroots.withNoctalia = true;
 
-  services.iwd.enable = true;
+  services.dhcpcd.enable = false;
+  services.networkmanager.enable = true;
   services.docker.enable = true;
   services.cups.enable = true;
   services.upower.enable = true;
@@ -39,6 +42,7 @@ in
   services.bootchart.stop.conditions = [ "service/ly/ready" ];
   services.flatpak.extraGroups = [ config.services.seatd.group ];
   services.power-profiles-daemon.enable = true;
+  services.incus.enable = true;
   services.power-profiles-daemon.extraGroups = [
     config.services.seatd.group
   ];
@@ -79,14 +83,13 @@ in
       "storage"
       "vboxusers"
       "adbusers"
-      # comment out if using elogind
+      "incus-admin"
+      "networkmanager"
       config.services.seatd.group
     ];
   };
 
   users.groups.adbusers = { };
-
-  configs.base.dotfileManagement.user = "ryan";
 
   # extra packages
   environment.systemPackages = with pkgs; [

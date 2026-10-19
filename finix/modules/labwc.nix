@@ -11,7 +11,6 @@ let
   fix-gtk-buttons = pkgs.writeShellScriptBin "fix-gtk-buttons" ''
     dconf write /org/gnome/desktop/wm/preferences/button-layout '":minimize,maximize,close"'
   '';
-  dots-user = config.configs.base.dotfileManagement.user;
 in
 {
   imports = with modules; [
@@ -94,28 +93,6 @@ in
           }
         });
       '';
-
-      system.activation.scripts.dotfiles = lib.stringAfter [ "users" ] (''
-        home=/home/${dots-user}
-        assets_dir=$home/.config/finix-config/finix/modules/assets
-
-        ln -sf $assets_dir/labwc/noctalia-shell/labwc $home/.config
-        chown ${dots-user} $home/.config/labwc/ -R
-
-        ln -sf $assets_dir/wallpapers $home/Pictures/Wallpapers
-        chown ${dots-user} $home/Pictures/Wallpapers/ -R
-
-        ln -sf $assets_dir/way-displays/ $home/.config
-        chown ${dots-user} $home/.config/way-displays/ -R
-
-        ln -sf $assets_dir/labwc/noctalia-shell/noctalia $home/.config
-        chown ${dots-user} $home/.config/noctalia/ -R
-      '');
-
-      # ++ lib.optionalString (config.configs.graphical-wlroots.enableNoctalia) (''
-      #   ln -sf -r $assets_dir/noctalia/ $home_dir/.config
-      #   chown ${dots-user} $home/.config/noctalia/ -R
-      # '');
 
       users.groups.storage = { };
       users.groups.netdev = { };

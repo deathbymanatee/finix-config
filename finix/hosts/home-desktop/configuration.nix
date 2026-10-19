@@ -67,7 +67,6 @@ in
       "storage"
       "adbusers"
       "networkmanager"
-      # comment out if using elogind
       config.services.seatd.group
     ];
   };
@@ -75,8 +74,6 @@ in
   users.groups.adbusers = { };
 
   providers.firewall.allowedTCPPorts = [ 22 ];
-
-  configs.base.dotfileManagement.user = "ryan";
 
   # custom modules
   modules.labwc.enable = true;
