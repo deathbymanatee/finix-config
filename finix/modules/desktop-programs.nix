@@ -51,8 +51,6 @@ in
       cheese
       loupe
       tor-browser
-      helium
-      helium-desktop
     ];
   };
 }

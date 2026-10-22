@@ -24,7 +24,6 @@ in
       power-profiles-daemon
       virtualbox
       upower
-      incus
     ]
     ++ communityModules;
 
@@ -42,7 +41,6 @@ in
   services.bootchart.stop.conditions = [ "service/ly/ready" ];
   services.flatpak.extraGroups = [ config.services.seatd.group ];
   services.power-profiles-daemon.enable = true;
-  services.incus.enable = true;
   services.power-profiles-daemon.extraGroups = [
     config.services.seatd.group
   ];
@@ -50,7 +48,7 @@ in
   providers.firewall.allowedTCPPorts = [ 22 ];
 
   programs.brightnessctl.enable = true;
-  programs.virtualbox.enable = true;
+  # programs.virtualbox.enable = true;
 
   # Set your time zone.
   time.timeZone = "America/Chicago";
@@ -83,7 +81,6 @@ in
       "storage"
       "vboxusers"
       "adbusers"
-      "incus-admin"
       "networkmanager"
       config.services.seatd.group
     ];
