@@ -17,11 +17,11 @@
     },
     "finix": {
       "locked": {
-        "lastModified": 1792448191,
-        "narHash": "sha256-+mTcB6uxMLY45h+iAOy+9Pd3uWkThr76FY1fQylcXWc=",
+        "lastModified": 1792713667,
+        "narHash": "sha256-UOXWFYm2aOl8y1/d29+I7Ga9gOqT9N/acgJ7nlHFbNs=",
         "owner": "finix-community",
         "repo": "finix",
-        "rev": "58c886c9a24d360f3acc51df6e316a2696240223",
+        "rev": "3b31e7b0619726ca9fccda47cbc6ecf9d3bf0faa",
         "type": "github"
       },
       "original": {

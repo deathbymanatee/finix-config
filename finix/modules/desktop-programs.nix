@@ -51,6 +51,7 @@ in
       cheese
       loupe
       tor-browser
+      vscodium
     ];
   };
 }

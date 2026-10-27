@@ -24,6 +24,7 @@ in
       power-profiles-daemon
       virtualbox
       upower
+      bluetooth
     ]
     ++ communityModules;
 
@@ -34,6 +35,7 @@ in
   services.networkmanager.enable = true;
   services.docker.enable = true;
   services.cups.enable = true;
+  services.bluetooth.enable = true;
   services.upower.enable = true;
   services.udev.enable = true;
   services.flatpak.enable = true;
@@ -44,6 +46,11 @@ in
   services.power-profiles-daemon.extraGroups = [
     config.services.seatd.group
   ];
+  services.bluetooth.settings = {
+    "Policy" = {
+      "AutoEnable" = false;
+    };
+  };
 
   providers.firewall.allowedTCPPorts = [ 22 ];
 
@@ -58,6 +65,7 @@ in
   modules.labwc.enable = true;
   modules.dev-tools.enable = true;
   modules.desktop-programs.enable = true;
+  modules.steam.enable = true;
 
   /*
     trying to do nixos-enter 'passwd' will result in 'command passwd not found',

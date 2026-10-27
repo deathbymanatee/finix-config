@@ -41,6 +41,11 @@ in
   services.dhcpcd.enable = false;
   services.networkmanager.enable = true;
   services.bluetooth.enable = true;
+  services.bluetooth.settings = {
+    "Policy" = {
+      "AutoEnable" = false;
+    };
+  };
 
   # Set your time zone.
   time.timeZone = "America/Chicago";
