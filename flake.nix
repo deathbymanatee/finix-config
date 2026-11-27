@@ -29,6 +29,9 @@
         ];
         overlays = [
           # (import ./musl-overlay.nix)
+          (final: prev: {
+            finit = pkgs.callPackage ./finit.nix {};
+          })
         ];
       };
 
