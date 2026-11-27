@@ -25,6 +25,7 @@ in
       virtualbox
       upower
       bluetooth
+      nh
     ]
     ++ communityModules;
 
@@ -56,6 +57,7 @@ in
 
   programs.brightnessctl.enable = true;
   # programs.virtualbox.enable = true;
+  programs.nh.enable = true;
 
   # Set your time zone.
   time.timeZone = "America/Chicago";

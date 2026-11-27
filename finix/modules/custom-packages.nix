@@ -68,12 +68,12 @@ let
     # Fire once when crossing below the threshold, not every time the battery changes below it.
     if (( previous >= low_threshold && percent < low_threshold )); then
       notify-send -u critical "Low battery" "Battery is ''${percent}%. You may want to plug in soon."
-      brightnessctl set 50%
+      brightnessctl set 30%
       powerprofilesctl set power-saver
     fi
     if (( previous >= critical_threshold && percent < critical_threshold )); then
       notify-send -u critical "Very low battery" "Battery is ''${percent}%. Plug in as soon as possible."
-      brightnessctl set 30%
+      brightnessctl set 10%
       powerprofilesctl set power-saver
     fi
   '';

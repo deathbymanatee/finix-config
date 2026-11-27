@@ -25,6 +25,9 @@
           "minio-2025-10-15T17-29-55Z"
         ];
         overlays = [
+          (final: prev: {
+            finit = pkgs.callPackage ./finit.nix {};
+          })
         ];
       };
 
