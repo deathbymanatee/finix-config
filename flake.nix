@@ -6,6 +6,8 @@
     # finix.url = "github:deathbymanatee/finix/modules/udev/systemd-udev";
     # finix.url = "git+file:///home/ryan/Projects/Nix/finix-fork";
     finix.url = "github:finix-community/finix";
+    helium-flake.url = "github:oxcl/nix-flake-helium-browser";
+    helium-flake.inputs.nixpkgs.follows = "nixpkgs";
     community-modules.url = "github:finix-community/community-modules";
   };
 
@@ -15,6 +17,7 @@
       nixpkgs,
       finix,
       community-modules,
+      helium-flake,
       ...
     }:
     let
@@ -30,8 +33,9 @@
         overlays = [
           # (import ./musl-overlay.nix)
           (final: prev: {
-            finit = pkgs.callPackage ./finit.nix {};
+            finit = pkgs.callPackage ./finit.nix { };
           })
+          helium-flake.overlays.default
         ];
       };
 
@@ -47,6 +51,7 @@
           modules = [
             {
               nixpkgs.pkgs = nixpkgs.lib.mkDefault pkgs;
+              environment.systemPackages = [ pkgs.helium ];
             }
             { networking.hostName = hostname; }
             (./finix/hosts/${hostname}/configuration.nix)
