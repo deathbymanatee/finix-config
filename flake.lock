@@ -2,11 +2,11 @@
   "nodes": {
     "community-modules": {
       "locked": {
-        "lastModified": 1791743568,
-        "narHash": "sha256-6gcFYf4BFHaApP+sB7N4alek0CJ+opNYBDNyl5MFQfE=",
+        "lastModified": 1794146976,
+        "narHash": "sha256-XO4j78hJpZe8bm9m2GSXTViFCq+LIMrgffOhRDnVogI=",
         "owner": "finix-community",
         "repo": "community-modules",
-        "rev": "a23be2c6a777fc0be1a0a857f6a5296db1eb054a",
+        "rev": "db914ad5e5b1a83ae393d484e2344908a6404ba2",
         "type": "github"
       },
       "original": {
@@ -17,11 +17,11 @@
     },
     "finix": {
       "locked": {
-        "lastModified": 1792713667,
-        "narHash": "sha256-UOXWFYm2aOl8y1/d29+I7Ga9gOqT9N/acgJ7nlHFbNs=",
+        "lastModified": 1794767911,
+        "narHash": "sha256-rAEasxjKu0mFqg9d8v2R4gh3B+1wu0WDRe+uwa/fQlA=",
         "owner": "finix-community",
         "repo": "finix",
-        "rev": "3b31e7b0619726ca9fccda47cbc6ecf9d3bf0faa",
+        "rev": "49db7a849d08d3d626cb2a584cb96e7ea38881fa",
         "type": "github"
       },
       "original": {
@@ -32,11 +32,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1792502884,
-        "narHash": "sha256-IoNisKcGbUjdd45qCqywGMCYmZ5EnkxezvLII0FWwNA=",
+        "lastModified": 1794537146,
+        "narHash": "sha256-Wpz/7x/YWnDIBu7yj6ixe8j6fIMsidd9Y+o1PqPF3iM=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "02c087f3fe673c9e317f206a627cb6b910336dbe",
+        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
         "type": "github"
       },
       "original": {

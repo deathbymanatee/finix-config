@@ -19,12 +19,16 @@
     }:
     let
       pkgs = import nixpkgs {
+        gcc.arch = "znver3";
+        gcc.tune = "znver3";
+        # system = "x86_64-unknown-linux-musl";
         system = "x86_64-linux";
         config.allowUnfree = true;
         config.permittedInsecurePackages = [
           "minio-2025-10-15T17-29-55Z"
         ];
         overlays = [
+          # (import ./musl-overlay.nix)
         ];
       };
 

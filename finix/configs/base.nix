@@ -52,6 +52,7 @@ in
 {
   imports = with modules; [
     nix-daemon
+    nh
     openssh
     sysklogd
     limine
@@ -106,6 +107,7 @@ in
     programs.bash.enable = true;
     programs.limine.enable = true;
     programs.limine.settings.editor_enabled = true;
+    programs.nh.enable = true;
 
     # sets NIX_PATH env variable for ad hoc nix shells
     security.pam.environment.NIX_PATH.default = "nixpkgs=${pkgs.path}";
