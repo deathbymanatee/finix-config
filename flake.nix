@@ -3,12 +3,16 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    finix.url = "github:deathbymanatee/finix/modules/eudev";
+    # finix.url = "github:deathbymanatee/finix/modules/eudev";
     # finix.url = "git+file:///home/ryan/Projects/Nix/finix-fork";
-    # finix.url = "github:finix-community/finix";
+    finix.url = "github:finix-community/finix";
     helium-flake.url = "github:oxcl/nix-flake-helium-browser";
     helium-flake.inputs.nixpkgs.follows = "nixpkgs";
     community-modules.url = "github:finix-community/community-modules";
+    infuse = {
+      url = "git+https://codeberg.org/amjoseph/infuse.nix";
+      flake = false;
+    };
   };
 
   outputs =
@@ -18,6 +22,7 @@
       finix,
       community-modules,
       helium-flake,
+      infuse,
       ...
     }:
     let
@@ -30,13 +35,14 @@
         config.permittedInsecurePackages = [
           "minio-2025-10-15T17-29-55Z"
         ];
-        overlays = [
-          # (import ./musl-overlay.nix)
-          (final: prev: {
-            finit = pkgs.callPackage ./finit.nix { };
-          })
-          helium-flake.overlays.default
-        ];
+        overlays =
+          let
+            infuse = (import (inputs.infuse + "/default.nix") { lib = nixpkgs.lib; }).v1.infuse;
+          in
+          [
+            (import ./overlay.nix { inherit infuse; })
+            helium-flake.overlays.default
+          ];
       };
 
       mkSystem =

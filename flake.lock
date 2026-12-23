@@ -17,16 +17,15 @@
     },
     "finix": {
       "locked": {
-        "lastModified": 1797979712,
-        "narHash": "sha256-J3Gkgb8+caIAhNaMo1baXXnEBygzlmGV3FJJBIZb2gs=",
-        "owner": "deathbymanatee",
+        "lastModified": 1798023370,
+        "narHash": "sha256-+glONdxHil0cPOtgb3D47Rj6UMsvj84QtRls1dNT3eU=",
+        "owner": "finix-community",
         "repo": "finix",
-        "rev": "f174952158690eea67a89001674bd4cf4e9258b7",
+        "rev": "75c93edf65020403eefa502a165ae462e797e018",
         "type": "github"
       },
       "original": {
-        "owner": "deathbymanatee",
-        "ref": "modules/eudev",
+        "owner": "finix-community",
         "repo": "finix",
         "type": "github"
       }
@@ -51,6 +50,22 @@
         "type": "github"
       }
     },
+    "infuse": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792963579,
+        "narHash": "sha256-xc3fDMajMbQUHj3Jm26SB8UhjEYx2bpHNu2DsGw5Lj8=",
+        "ref": "refs/heads/trunk",
+        "rev": "fb79a7663a229c41400256359882261fc23f001a",
+        "revCount": 59,
+        "type": "git",
+        "url": "https://codeberg.org/amjoseph/infuse.nix"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/amjoseph/infuse.nix"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1797460341,
@@ -72,6 +87,7 @@
         "community-modules": "community-modules",
         "finix": "finix",
         "helium-flake": "helium-flake",
+        "infuse": "infuse",
         "nixpkgs": "nixpkgs"
       }
     }
