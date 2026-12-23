@@ -26,6 +26,7 @@ in
       upower
       bluetooth
       nh
+      eudev
     ]
     ++ communityModules;
 

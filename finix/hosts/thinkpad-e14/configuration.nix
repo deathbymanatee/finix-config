@@ -20,7 +20,7 @@ in
       dhcpcd
       flatpak
       docker
-      udev
+      eudev
     ]
     ++ communityModules;
 

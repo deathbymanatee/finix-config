@@ -21,7 +21,7 @@ in
       docker
       networkmanager
       bluetooth
-      udev
+      eudev
     ]
     ++ communityModules;
 
