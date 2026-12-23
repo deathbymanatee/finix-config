@@ -60,7 +60,7 @@ in
       ];
 
       services.gvfs.enable = true;
-      services.udev.packages = [
+      providers.devices.udev.packages = [
         pkgs.libmtp.out
         (pkgs.callPackage ./android-udev-rules.nix { })
       ];

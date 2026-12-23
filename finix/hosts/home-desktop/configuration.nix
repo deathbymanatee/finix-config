@@ -21,6 +21,7 @@ in
       docker
       networkmanager
       bluetooth
+      udev
     ]
     ++ communityModules;
 
@@ -33,11 +34,11 @@ in
   services.flatpak.enable = true;
   services.flatpak.extraGroups = [ config.services.seatd.group ];
   services.docker.enable = true;
-  services.udev.enable = true;
+  services.eudev.enable = true;
   services.cups.enable = true;
   services.bootchart.enable = true;
   services.bootchart.stop.conditions = [ "service/ly/ready" ];
-  services.udev.packages = [ pkgs.android-tools ];
+  providers.devices.udev.packages = [ pkgs.android-tools ];
   services.dhcpcd.enable = false;
   services.networkmanager.enable = true;
   services.bluetooth.enable = true;

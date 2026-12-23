@@ -52,6 +52,7 @@ in
       loupe
       tor-browser
       vscodium
+      gnome-clocks
     ];
   };
 }

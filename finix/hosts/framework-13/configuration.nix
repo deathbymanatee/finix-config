@@ -38,7 +38,7 @@ in
   services.cups.enable = true;
   services.bluetooth.enable = true;
   services.upower.enable = true;
-  services.udev.enable = true;
+  services.eudev.enable = true;
   services.flatpak.enable = true;
   services.bootchart.enable = true;
   services.bootchart.stop.conditions = [ "service/ly/ready" ];

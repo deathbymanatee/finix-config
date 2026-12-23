@@ -17,9 +17,9 @@ let
     hostname=$HOSTNAME
     nix flake update
     if [[ "$1" == "boot" ]]; then
-      sudo nixos-rebuild boot --flake .#$hostname
+      nh os boot .#$hostname
     else
-      sudo nixos-rebuild switch --flake .#$hostname
+      nh os switch .#$hostname
     fi
     nix store optimise
     sudo nix store optimise
@@ -29,9 +29,9 @@ let
     cd ~/.config/finix-config
     git add .
     if [[ "$1" == "boot" ]]; then
-      sudo nixos-rebuild boot --flake .#$hostname
+      nh os boot .#$hostname
     else
-      sudo nixos-rebuild switch --flake .#$hostname
+      nh os switch .#$hostname
     fi
   '';
 

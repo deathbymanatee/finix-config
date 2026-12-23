@@ -2,11 +2,11 @@
   "nodes": {
     "community-modules": {
       "locked": {
-        "lastModified": 1794146976,
-        "narHash": "sha256-XO4j78hJpZe8bm9m2GSXTViFCq+LIMrgffOhRDnVogI=",
+        "lastModified": 1797697106,
+        "narHash": "sha256-yM4+nwXHhWuA5Ky5MwrL5O0p2XZnOw5hlFO4Z6i2uQ4=",
         "owner": "finix-community",
         "repo": "community-modules",
-        "rev": "db914ad5e5b1a83ae393d484e2344908a6404ba2",
+        "rev": "439e7c453ce170ebdf164595b731311c72269374",
         "type": "github"
       },
       "original": {
@@ -17,15 +17,16 @@
     },
     "finix": {
       "locked": {
-        "lastModified": 1795227528,
-        "narHash": "sha256-+X0uDRrXGYGXyMkn8Lz6yqZ8rqX3imho085jOAFQ4Jo=",
-        "owner": "finix-community",
+        "lastModified": 1797979712,
+        "narHash": "sha256-J3Gkgb8+caIAhNaMo1baXXnEBygzlmGV3FJJBIZb2gs=",
+        "owner": "deathbymanatee",
         "repo": "finix",
-        "rev": "4dd45cddc2e739d9ed2c915b79f2130307730b0f",
+        "rev": "f174952158690eea67a89001674bd4cf4e9258b7",
         "type": "github"
       },
       "original": {
-        "owner": "finix-community",
+        "owner": "deathbymanatee",
+        "ref": "modules/eudev",
         "repo": "finix",
         "type": "github"
       }
@@ -37,11 +38,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795716490,
-        "narHash": "sha256-1t9mbb3lMkGY/NDqRvlHsiybCpK2TKoWRNhRYbfF9io=",
+        "lastModified": 1797604894,
+        "narHash": "sha256-gfy0WLkhKqyWZ35ar75zTik7xpjmbXxo1ZGZ1Xa2Rjk=",
         "owner": "oxcl",
         "repo": "nix-flake-helium-browser",
-        "rev": "e78a6de9e4c918b1b6d1bf0692f49f19e2729b1b",
+        "rev": "9db24f88937943a467cf628b225264df0947555b",
         "type": "github"
       },
       "original": {
@@ -52,11 +53,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
