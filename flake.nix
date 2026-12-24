@@ -4,8 +4,6 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     finix.url = "github:deathbymanatee/finix/modules/eudev";
-    # finix.url = "git+file:///home/ryan/Projects/Nix/finix-fork";
-    # finix.url = "github:finix-community/finix";
     helium-flake.url = "github:oxcl/nix-flake-helium-browser";
     helium-flake.inputs.nixpkgs.follows = "nixpkgs";
     community-modules.url = "github:finix-community/community-modules";
@@ -31,10 +29,6 @@
           "minio-2025-10-15T17-29-55Z"
         ];
         overlays = [
-          # (import ./musl-overlay.nix)
-          (final: prev: {
-            finit = pkgs.callPackage ./finit.nix { };
-          })
           helium-flake.overlays.default
         ];
       };

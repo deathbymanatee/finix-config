@@ -22,6 +22,7 @@ in
       networkmanager
       bluetooth
       eudev
+      virtualbox
     ]
     ++ communityModules;
 
@@ -47,6 +48,8 @@ in
       "AutoEnable" = false;
     };
   };
+
+  programs.virtualbox.enable = true;
 
   # Set your time zone.
   time.timeZone = "America/Chicago";
